@@ -9,7 +9,7 @@ def SaltAndPepper(img):
     number_of_pixels = random.randint(300, 10000) 
 
     for i in range(number_of_pixels):
-        #pich random x,y coordinates
+        #pick random x,y coordinates
         x_coords=random.randint(0,w-1)
         y_coords=random.randint(0,h-1)
 
